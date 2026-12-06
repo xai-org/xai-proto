@@ -233,7 +233,8 @@ message ListBatchesRequest {
   // Number of batches to return on a page. Defaults to 100.
   int32 limit = 1;
 
-  // Optional pagination token to retrieve a specific page. Provided by `pagination_token` in `ListBatchesResponse`.
+  // Omit for the first page. To continue, pass the pagination_token from the previous
+  // ListBatchesResponse unchanged and keep the request parameters the same.
   optional string pagination_token = 2;
 }
 
@@ -266,7 +267,8 @@ message ListBatchRequestMetadataRequest {
   // Number of batch request metadata to return on a page. Defaults to 100.
   int32 limit = 2;
 
-  // Optional pagination token to retrieve a specific page. Provided by `pagination_token` in `ListBatchRequestMetadataResponse`.
+  // Omit for the first page. To continue, pass the pagination_token from the previous
+  // ListBatchRequestMetadataResponse unchanged and keep the request parameters the same.
   optional string pagination_token = 3;
 
   // Optional filter by request state. If empty, all states are returned.
@@ -293,7 +295,8 @@ message ListBatchResultsRequest {
   // Number of batch request results to return on a page. Defaults to 100.
   int32 limit = 2;
 
-  // Optional pagination token to retrieve a specific page. Provided by `pagination_token` in `ListBatchResultsResponse`.
+  // Omit for the first page. To continue, pass the pagination_token from the previous
+  // ListBatchResultsResponse unchanged and keep the request parameters the same.
   optional string pagination_token = 3;
 }
 
