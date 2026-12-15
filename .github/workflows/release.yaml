@@ -25,6 +25,7 @@ jobs:
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           fetch-depth: 0 # Fetch all history to ensure tag information is available
+          persist-credentials: false
 
       - name: Create GitHub Release
         env:
