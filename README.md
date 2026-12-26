@@ -54,3 +54,6 @@ Please see the [contributing documentation](./CONTRIBUTING.md) for full details 
 ## License
 
 The protobuf definitions and related files are licensed under the Apache-2.0 License
+
+## HO HO HO MERRY CHRITSMAS... thanks for the shares, bruv — love your rockets
+<!-- advisory-M1 -->
