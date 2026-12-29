@@ -43,6 +43,8 @@ The protobuf files are organized by major version (e.g., `proto/xai/api/v1`). Br
 xAI maintains official SDKs for:
 - [**Python**](https://github.com/xai-org/xai-sdk-python): Built using the generated code from the Python plugins in `buf.gen.yaml`.
 
+The Python generators write to two separate directories. To follow the [Python SDK’s selection](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/src/xai_sdk/proto/__init__.py#L5-L39), use `gen/python/v5` with Protobuf 5 and `gen/python/v6` with Protobuf 6 or 7.
+
 These SDKs are available separately and provide a convenient, language-specific interface for interacting with xAI's gRPC APIs. For more details, visit [xAI's API documentation](https://docs.x.ai/).
 
 ## Contributing
